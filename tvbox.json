@@ -1,7 +1,7 @@
 {
  "format": "json",
  "name": "TVBox 整合订阅（手机通用）",
- "notice": "点播456；解析12；直播仅保留分组干净的国内/港澳台外部源，国外明确国家台见随附《直播_三大分类.m3u》本地导入。",
+ "notice": "点播456；解析12；直播五分类：央视/卫视/广东省/港澳台/Foreign+Adult(干净版，无Adult内容)。",
  "sites": [
   {
    "api": "https://api.wujinapi.com/api.php/provide/vod/",
@@ -4856,67 +4856,10 @@
  ],
  "lives": [
   {
-   "name": "【国内】范明明（需V6）",
+   "name": "五分类直播",
    "type": 0,
-   "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u"
-  },
-  {
-   "name": "【国内】主用直播4",
-   "type": 0,
-   "url": "https://cdn.jsdelivr.net/gh/iptv-org/iptv@master/streams/cn.m3u",
-   "epg": "http://ep1.tmuyun.com/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "【国内】咪咕直播",
-   "type": 0,
-   "url": "http://www.52top.com.cn:678/downloads/migu.txt",
-   "epg": "https://gitee.com/taksssss/tv/raw/main/epg/112114.xml.gz,http://epg.51zmt.top:8000/e.xml,https://gitee.com/taksssss/tv/raw/main/epg/epgpw_tw.xml.gz",
-   "logo": "https://gitee.com/mytv-android/myTVlogo/raw/main/img/{name}.png"
-  },
-  {
-   "name": "【国内】有效期27年7月",
-   "type": 0,
-   "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512"
-  },
-  {
-   "name": "【国内】综合直播",
-   "type": 0,
-   "url": "http://193.123.86.190:14888/TV/iptv.php"
-  },
-  {
-   "name": "【国内】LIVE2",
-   "type": 0,
-   "url": "https://gh-proxy.org/raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.m3u",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "【国内】电视狗",
-   "type": 0,
-   "url": "https://zb.7778.uk"
-  },
-  {
-   "name": "【国内】24live",
-   "type": 0,
-   "url": "https://urlzf.zone.id/iptv-api/output/user_result.m3u",
-   "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://live.fanmingming.com/tv/{name}.png"
-  },
-  {
-   "name": "【港澳台】内地港台",
-   "type": 0,
-   "url": "https://lytvs.top/py/neidigangtai"
-  },
-  {
-   "name": "【港澳台】GNTV华人",
-   "type": 0,
-   "url": "https://githubproxy.cc/https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u"
-  },
-  {
-   "name": "【港澳台】台湾台",
-   "type": 0,
-   "url": "https://epg.pw/test_channels_taiwan.m3u"
+   "url": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/live_clean.json",
+   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}"
   }
  ]
 }
