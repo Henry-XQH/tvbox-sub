@@ -1,0 +1,766 @@
+{
+  "archived_at": "2026-12-10T16:46:29+08:00",
+  "note": "18条新订阅摸底存档，未并入FULL/TV/LibreTV三套成品。脚本源(js/py/jar)LibreTV不收录；下表测速为采集接口单测结果。",
+  "stats": {
+    "sources": 18,
+    "pool_total": 1771,
+    "added_total": 953,
+    "added_http": 93,
+    "added_script": 860,
+    "usable_cms": 13,
+    "adult_hit": 13,
+    "adult_false_positive": 2
+  },
+  "sources": [
+    {
+      "name": "心魔",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/yw88075/tvbox/main/yw.json",
+      "sites": 151
+    },
+    {
+      "name": "潇洒",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "sites": 112
+    },
+    {
+      "name": "菜妮丝",
+      "url": "https://0.wudaozhe.net/tvbox/菜妮丝.json",
+      "sites": 37
+    },
+    {
+      "name": "肥猫",
+      "url": "https://0.wudaozhe.net/tvbox/肥猫.json",
+      "sites": 41
+    },
+    {
+      "name": "饭太硬",
+      "url": "https://0.wudaozhe.net/tvbox/饭太硬.json",
+      "sites": 50
+    },
+    {
+      "name": "饭太硬备用",
+      "url": "https://0.wudaozhe.net/tvbox/饭太硬2线.json",
+      "sites": 50
+    },
+    {
+      "name": "健康家用",
+      "url": "https://gitlab.com/noimank/tvbox/-/raw/main/tvbox1.json",
+      "sites": 64
+    },
+    {
+      "name": "嗷呜",
+      "url": "https://0.wudaozhe.net/tvbox/嗷呜.json",
+      "sites": 86
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json",
+      "sites": 0
+    },
+    {
+      "name": "ok线路",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "sites": 234
+    },
+    {
+      "name": "挺好分享多仓",
+      "url": "http://ztha.top/TVBox/GYCK.json",
+      "sites": 0
+    },
+    {
+      "name": "小盒子多仓",
+      "url": "http://xhztv.top/dc",
+      "sites": 0
+    },
+    {
+      "name": "小盒子",
+      "url": "http://xhztv.top/xhz",
+      "sites": 54
+    },
+    {
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "sites": 62
+    },
+    {
+      "name": "夏夏影视",
+      "url": "https://11405.kstore.space/xiaye/qk4k.json",
+      "sites": 43
+    },
+    {
+      "name": "创享影视",
+      "url": "https://ys.cxkjg.cn/api/provide/tvbox",
+      "sites": 0
+    },
+    {
+      "name": "老张",
+      "url": "https://zhangqun1818.serv00.net/zq/api.json",
+      "sites": 19
+    },
+    {
+      "name": "王二小",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "sites": 97
+    }
+  ],
+  "usable_cms": [
+    {
+      "name": "❤光速资源",
+      "src": "心魔",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "code": 200,
+      "ms": 788,
+      "count": 20
+    },
+    {
+      "name": "❤淘片资源",
+      "src": "心魔",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "code": 200,
+      "ms": 1181,
+      "count": 30
+    },
+    {
+      "name": "🕹️淘片┃采集",
+      "src": "ok线路",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "code": 200,
+      "ms": 1181,
+      "count": 30
+    },
+    {
+      "name": "🥑┃量子┃资源",
+      "src": "ok线路",
+      "type": 1,
+      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "code": 200,
+      "ms": 1321,
+      "count": 20
+    },
+    {
+      "name": "🐯虎牙采集",
+      "src": "ok线路",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "code": 200,
+      "ms": 1012,
+      "count": 20
+    },
+    {
+      "name": "影视 | 天涯",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "type": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "code": 200,
+      "ms": 630,
+      "count": 20
+    },
+    {
+      "name": "影视 | 建安",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "code": 200,
+      "ms": 1417,
+      "count": 20
+    },
+    {
+      "name": "移动｜星源",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/pt.php/provide/vod/",
+      "code": 200,
+      "ms": 1468,
+      "count": 0
+    },
+    {
+      "name": "酷我｜音乐",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/kuwo.php/provide/vod",
+      "code": 200,
+      "ms": 1060,
+      "count": 0
+    },
+    {
+      "name": "咪咕｜音乐",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/miguyy.php/provide/vod",
+      "code": 200,
+      "ms": 745,
+      "count": 0
+    },
+    {
+      "name": "A站｜星源",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/acfun.php/provide/vod",
+      "code": 200,
+      "ms": 1895,
+      "count": 0
+    },
+    {
+      "name": "小咕｜星源",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/咪咕.php",
+      "code": 200,
+      "ms": 587,
+      "count": 0
+    },
+    {
+      "name": "小乐｜星源",
+      "src": "夏夏影视",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/ls.php/vod",
+      "code": 200,
+      "ms": 572,
+      "count": 0
+    }
+  ],
+  "adult_hit": [
+    {
+      "name": "❤非凡资源",
+      "src": "心魔",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "reason": [
+        "点名:非凡主域"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "❤ikun资源",
+      "src": "心魔",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "reason": [
+        "点名:ikun鸡坤"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "非凡┃影视",
+      "src": "菜妮丝",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "reason": [
+        "点名:非凡主域"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "💕6V电影网(磁力)",
+      "src": "健康家用",
+      "api": "csp_SixV",
+      "reason": [
+        "成人域名"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "🔥┃经典┃推荐",
+      "src": "嗷呜",
+      "api": "csp_XxxgAmns",
+      "reason": [
+        "成人域名"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "🧲┃新6V┃磁力",
+      "src": "ok线路",
+      "api": "csp_SixV",
+      "reason": [
+        "成人域名"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "🔥┃骚火┃影视",
+      "src": "ok线路",
+      "api": "./libs/js/drpy2.min.js",
+      "reason": [
+        "成人名称"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "WebDAV",
+      "src": "ok线路",
+      "api": "csp_WebDAV",
+      "reason": [
+        "成人名称"
+      ],
+      "falsePositive": true
+    },
+    {
+      "name": "影视 | 骚火电影[js]",
+      "src": "挺好分享多仓 › 🚀高天流云",
+      "api": "./lib/drpy2.min.js",
+      "reason": [
+        "成人名称"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "🧲新6V",
+      "src": "小盒子多仓 › 🚀小盒子",
+      "api": "csp_SixV",
+      "reason": [
+        "成人域名"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "IK",
+      "src": "小盒子多仓 › 🐹dxawi",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/",
+      "reason": [
+        "点名:ikun鸡坤"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "新6V磁力",
+      "src": "小盒子多仓 › 🐹dxawi",
+      "api": "csp_SixV",
+      "reason": [
+        "成人域名"
+      ],
+      "falsePositive": false
+    },
+    {
+      "name": "👁️WebDav┃DIY👁️",
+      "src": "王二小",
+      "api": "csp_WebDAVGuard",
+      "reason": [
+        "成人名称"
+      ],
+      "falsePositive": true
+    }
+  ],
+  "http_dead_sample": [
+    {
+      "name": "❤非凡资源",
+      "src": "心魔",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "❤量子资源2",
+      "src": "心魔",
+      "api": "http://cj.lziapi.com/api.php/provide/vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "❤天空资源",
+      "src": "心魔",
+      "api": "https://m3u8.tiankongapi.com/api.php/provide/vod/from/tkm3u8/?ac=list",
+      "code": 302,
+      "probe": "已测"
+    },
+    {
+      "name": "❤飞速资源",
+      "src": "心魔",
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "code": 200,
+      "probe": "已测"
+    },
+    {
+      "name": "❤优质资源",
+      "src": "心魔",
+      "api": "https://api.1080zyku.com/inc/api_mac10.php?ac=list",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "❤新浪资源",
+      "src": "心魔",
+      "api": "https://api.xinlangapi.com/xinlangapi.php/provide//vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "��卧龙资源",
+      "src": "心魔",
+      "api": "https://collect.wolongzyw.com/api.php/provide/vod/",
+      "code": 200,
+      "probe": "已测"
+    },
+    {
+      "name": "❤鱼乐资源",
+      "src": "心魔",
+      "api": "https://api.yulecj.com/api.php/provide/vod/?ac=list",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "❤fox",
+      "src": "心魔",
+      "api": "https://api.foxzyapi.com/api.php/provide/vod/?ac=list",
+      "code": 302,
+      "probe": "已测"
+    },
+    {
+      "name": "❤暴风资源",
+      "src": "心魔",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "❤猫咪",
+      "src": "心魔",
+      "api": "http://zy.xiaomaomi.vip/api.php/provide/vod/?ac=list",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "❤快看",
+      "src": "心魔",
+      "api": "https://kuaikan-api.com/api.php/provide/vod/?ac=list",
+      "code": "ERR:ECONNRESET",
+      "probe": "已测"
+    },
+    {
+      "name": "❤ikun资源",
+      "src": "心魔",
+      "api": "https://ikunzyapi.com/api.php/provide/vod/from/ikm3u8/at/json",
+      "code": "ERR:ECONNRESET",
+      "probe": "已测"
+    },
+    {
+      "name": "非凡┃影视",
+      "src": "菜妮丝",
+      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "📚┃儿童┃启蒙",
+      "src": "肥猫",
+      "api": "http:///api/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "🐯虎牙┃直播",
+      "src": "饭太硬",
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "🐟斗鱼┃直播",
+      "src": "饭太硬",
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "📚儿童┃启蒙",
+      "src": "饭太硬",
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥豆瓣",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥短剧网",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥360",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥芒果",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥腾讯",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥爱奇艺",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥搜狗",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥优酷",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥���趣(少儿)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥兔小贝(少儿)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥有声绘本(少儿)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥斗鱼直播",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥虎牙直播",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥哔哩直播",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥310直播(体育)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥88看球(体育)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥JRKAN直播(体育)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥抓饭体育(体育)",
+      "src": "健康家用",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/lib/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥哔哩合集",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥爱看",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥厂长",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥低端",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥两个BT",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥怡萱动漫",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "💥子子影视",
+      "src": "健康家用",
+      "api": "https://www.agit.ai/fantaiying/dr_py/raw/branch/main/libs/drpy2.min.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "👒┃小胡┃资源┃",
+      "src": "ok线路",
+      "api": "http://c.小胡.icu/api.php/provide/vod/",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "🐉┃索尼┃高清",
+      "src": "ok线路",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "🥗┃非凡┃资源",
+      "src": "ok线路",
+      "api": "http://ffzy1.tv/api.php/provide/vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "🦁┃四九┃资源",
+      "src": "ok线路",
+      "api": "https://49zy1.com/api.php/provide/vod/?ac=list",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "🛰️飞速┃采集",
+      "src": "ok线路",
+      "api": "https://www.feisuzyapi.com/api.php/provide/vod/?ac=list",
+      "code": 200,
+      "probe": "已测"
+    },
+    {
+      "name": "🐯┃奇虎┃采集",
+      "src": "ok线路",
+      "api": "https://caiji.qhzyapi.com/api.php/provide/vod/",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "⛱┃可可┃采集",
+      "src": "ok线路",
+      "api": "https://kekezy1.com/api.php/provide/vod/?ac=list",
+      "code": "ERR:ENOTFOUND",
+      "probe": "已测"
+    },
+    {
+      "name": "🌪️暴风影音",
+      "src": "ok线路",
+      "api": "https://app.bfzyapi.com/api.php/provide/vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "🎶明星┃MV",
+      "src": "ok线路",
+      "api": "https://mv.wogg.link/mv/vod",
+      "code": 200,
+      "probe": "已测"
+    },
+    {
+      "name": "🎹┃MTV┃合集",
+      "src": "ok线路",
+      "api": "https://mv.wogg.link/mv/vod",
+      "code": 200,
+      "probe": "已测"
+    },
+    {
+      "name": "🐼｜独播库",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "https://files.catbox.moe/gd1tos.js",
+      "code": null,
+      "probe": "未测(js库)"
+    },
+    {
+      "name": "影视 | 电影天堂",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "影视 | 量子[直连]",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "https://cj.lziapi.com/api.php/provide/vod/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "影视 | 索尼[直连]",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "https://suoniapi.com/api.php/provide/vod/at/xml/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "影视 | 率率[直连]",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "https://suoniapi.com/api.php/provide/vod/?ac=list",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "影视 | 暴風[直连]",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "https://bfzyapi.com/api.php/provide/vod/?ac=list",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    },
+    {
+      "name": "️天堂┃采集",
+      "src": "挺好分享多仓 › 🚀小马线路",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/m3u8/",
+      "code": "TIMEOUT",
+      "probe": "已测"
+    }
+  ]
+}
