@@ -92,16 +92,6 @@
       "group": "综合-采集站"
     },
     {
-      "key": "非凡影视-2",
-      "name": "非凡影视",
-      "type": 0,
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站"
-    },
-    {
       "api": "http://ffzy4.tv/api.php/provide/vod/",
       "key": "ad1116ca9a9b3057570066086c9c9698",
       "name": "7-非凡",
@@ -331,16 +321,6 @@
         "动漫电影",
         "里番动漫"
       ],
-      "group": "综合-采集站"
-    },
-    {
-      "key": "site_1788023706071",
-      "name": "非凡",
-      "type": 0,
-      "api": "http://api.ffzyapi.com/api.php/provide/vod/from/feifan/at/xml/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
       "group": "综合-采集站"
     },
     {
@@ -13642,8 +13622,8 @@
   "tihuan": [
     "cnzz.com"
   ],
-  "version": "2026-12-10-tv1",
-  "updated_at": "2026-12-10T14:57:48+08:00",
+  "version": "2026-12-10-tv2",
+  "updated_at": "2026-12-10T16:21:33+08:00",
   "recommended_meta": {
     "generated_at": "2026-12-09T04:49:39",
     "base": "tvbox.json",
