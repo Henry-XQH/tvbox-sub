@@ -31,6 +31,10 @@ https://cdn3.indevs.in/stream/live/iqiyi/
 http://cdn5.163189.xyz/163189/viu
 #EXTINF:-1 tvg-name="ViuTV" tvg-id="ViuTV" tvg-logo="https://tb.zbds.top/logo/ViuTV.png" group-title="港台频道", ViuTV
 https://10.fast.hidns.vip/163189/viu/
+#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" tvg-logo="https://tb.zbds.top/logo/ViuTVsix.png" group-title="港台频道", ViuTVsix
+http://cdn5.163189.xyz/163189/viu6
+#EXTINF:-1 tvg-name="ViuTVsix" tvg-id="ViuTVsix" tvg-logo="https://tb.zbds.top/logo/ViuTVsix.png" group-title="港台频道", ViuTVsix
+https://10.fast.hidns.vip/163189/viu6/
 #EXTINF:-1 tvg-name="CCTV1" tvg-id="CCTV1" tvg-logo="https://tb.zbds.top/logo/CCTV1.png" group-title="央视", CCTV1
 http://173.208.212.130:8181/720p/cctv1.m3u8
 #EXTINF:-1 tvg-name="CCTV3" tvg-id="CCTV3" tvg-logo="https://tb.zbds.top/logo/CCTV3.png" group-title="央视", CCTV3
