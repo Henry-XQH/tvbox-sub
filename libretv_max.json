@@ -75,15 +75,6 @@
       "isAdult": false
     },
     {
-      "name": "非凡影视",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-      "url": "https://api.ffzyapi.com/api.php/provide/vod/from/ffm3u8/at/xml/",
-      "detail": "https://api.ffzyapi.com",
-      "type": 0,
-      "group": "综合-采集站",
-      "isAdult": false
-    },
-    {
       "name": "7-非凡",
       "api": "http://ffzy4.tv/api.php/provide/vod/",
       "url": "http://ffzy4.tv/api.php/provide/vod/",
@@ -232,15 +223,6 @@
       "api": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
       "url": "https://www.mdzyapi.com/api.php/provide/vod/at/xml/",
       "detail": "https://www.mdzyapi.com",
-      "type": 0,
-      "group": "综合-采集站",
-      "isAdult": false
-    },
-    {
-      "name": "非凡",
-      "api": "http://api.ffzyapi.com/api.php/provide/vod/from/feifan/at/xml/",
-      "url": "http://api.ffzyapi.com/api.php/provide/vod/from/feifan/at/xml/",
-      "detail": "http://api.ffzyapi.com",
       "type": 0,
       "group": "综合-采集站",
       "isAdult": false
