@@ -1,0 +1,12 @@
+{
+  "name": "港台直播（14台）",
+  "sites": [],
+  "parses": [],
+  "lives": [
+    {
+      "name": "港台频道",
+      "type": 0,
+      "url": "https://ghfast.top/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/tw_channels.m3u"
+    }
+  ]
+}
