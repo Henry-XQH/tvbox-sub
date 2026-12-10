@@ -497,15 +497,6 @@
       "filterable": 0
     },
     {
-      "key": "3a565658ffb7ec926e61756240866e64",
-      "name": "30无尽",
-      "type": "cms",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "猫眼资源-3",
       "name": "影视猫眼",
       "type": "cms",
@@ -13652,7 +13643,7 @@
     "cnzz.com"
   ],
   "version": "2026-12-10-tv1",
-  "updated_at": "2026-12-10T14:44:54+08:00",
+  "updated_at": "2026-12-10T14:57:48+08:00",
   "recommended_meta": {
     "generated_at": "2026-12-09T04:49:39",
     "base": "tvbox.json",
