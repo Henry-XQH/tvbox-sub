@@ -551,15 +551,6 @@
       "filterable": 0
     },
     {
-      "key": "vnzyz.com",
-      "name": "越南直连",
-      "type": "cms",
-      "api": "https://vnzyz.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "金鹰影视e",
       "name": "金鹰影视",
       "type": "cms",
@@ -573,15 +564,6 @@
       "name": "33墨斗",
       "type": "cms",
       "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "08770a213d5c282a0fe20bf7648a9aba",
-      "name": "3非凡",
-      "type": "cms",
-      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -13670,7 +13652,7 @@
     "cnzz.com"
   ],
   "version": "2026-12-10-tv1",
-  "updated_at": "2026-12-10T14:37:53+08:00",
+  "updated_at": "2026-12-10T14:44:54+08:00",
   "recommended_meta": {
     "generated_at": "2026-12-09T04:49:39",
     "base": "tvbox.json",
