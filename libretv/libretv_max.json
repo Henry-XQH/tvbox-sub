@@ -487,6 +487,24 @@
       "url": "http://tyyszy.com/api.php/provide/vod",
       "detail": "http://tyyszy.com/api.php/provide/vod",
       "isAdult": false
+    },
+    {
+      "name": "虎牙·动漫港剧",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "detail": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "isAdult": false
+    },
+    {
+      "name": "红牛·含动漫",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "detail": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "豪华·含动漫",
+      "url": "https://hhzyapi.com/api.php/provide/vod/",
+      "detail": "https://hhzyapi.com/api.php/provide/vod/",
+      "isAdult": false
     }
   ],
   "liveSources": [
