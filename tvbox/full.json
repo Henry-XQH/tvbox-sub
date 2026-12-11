@@ -11919,6 +11919,90 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
+    },
+    {
+      "key": "taopian",
+      "name": "淘片·动漫港台",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合采集·含动漫港台",
+      "categories": [
+        "动漫/国产动漫",
+        "动漫/日本动漫",
+        "综艺/港台综艺",
+        "电视剧/台湾剧"
+      ]
+    },
+    {
+      "key": "guangsu",
+      "name": "光速·动漫gsm3u8",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合采集·含动漫港台",
+      "categories": [
+        "动漫",
+        "电影",
+        "电视剧",
+        "综艺"
+      ]
+    },
+    {
+      "key": "huya",
+      "name": "虎牙·动漫港剧",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合采集·含动漫港台",
+      "categories": [
+        "中国动漫",
+        "日本动漫",
+        "香港剧",
+        "电视剧"
+      ]
+    },
+    {
+      "key": "tianya",
+      "name": "天涯·综合",
+      "type": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "综合采集·含动漫港台",
+      "categories": [
+        "动漫",
+        "电影",
+        "电视剧",
+        "综艺"
+      ]
+    },
+    {
+      "key": "xigua",
+      "name": "西瓜卡通(已修复)",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "group": "动漫脚本·已修复"
+    },
+    {
+      "key": "yinghua",
+      "name": "樱花动漫(已修复)",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "group": "动漫脚本·已修复"
     }
   ],
   "lives": [
