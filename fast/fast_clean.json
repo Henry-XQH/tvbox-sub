@@ -1765,19 +1765,6 @@
    "group": "其他"
   },
   {
-   "key": "Moovie 影牛.py",
-   "name": "💥Moovie 影牛💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/Moovie 影牛.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "TOPTV.py",
    "name": "💥TOPTV💥",
    "type": 3,
@@ -2025,19 +2012,6 @@
    "group": "其他"
   },
   {
-   "key": "vf四级老片.py",
-   "name": "💥vf四级老片💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/vf四级老片.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "yd影视.py",
    "name": "💥yd影视💥",
    "type": 3,
@@ -2237,19 +2211,6 @@
    "name": "💥善良的小姨子💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/善良的小姨子.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
-   "key": "夜色.py",
-   "name": "💥夜色💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/夜色.py",
    "ext": "",
    "jar": "",
    "searchable": 1,
@@ -3199,19 +3160,6 @@
    "name": "💥韩剧巴士💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/韩剧巴士.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
-   "key": "韩国BJ.py",
-   "name": "💥韩国BJ💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/韩国BJ.py",
    "ext": "",
    "jar": "",
    "searchable": 1,
@@ -4862,19 +4810,6 @@
    "filterable": 1,
    "categories": [],
    "group": "新增-采集"
-  },
-  {
-   "key": "vf.py",
-   "name": "💥vf333💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/vf.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
   },
   {
    "key": "HkTv",
