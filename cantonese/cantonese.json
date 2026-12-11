@@ -1,7 +1,7 @@
 {
-  "name": "粤语动漫·测试订阅",
-  "version": "2026-12-11-cantonese-v2",
-  "desc": "仅点播；综合CMS含动漫/港剧分区，动漫脚本源主站在线待实测；西瓜卡通已按新pframe链路修复；粤漫未纳入。",
+  "name": "粤语动漫·手机TVBox版2.0",
+  "version": "2026-12-11-cantonese-tvbox-v2",
+  "desc": "仅点播；CMS 已实测可播；西瓜卡通已按新pframe链路修复；其余第三方脚本源列表结构已变/未实测，暂未纳入。",
   "spider": "",
   "wallpaper": "",
   "sites": [
@@ -102,32 +102,11 @@
       "group": "综合采集·含动漫港台"
     },
     {
-      "key": "yinghua",
-      "name": "樱花动漫",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/樱花动漫.py",
-      "group": "动漫脚本·待测"
-    },
-    {
       "key": "xigua",
       "name": "西瓜卡通(已修复)",
       "type": 3,
       "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
-      "group": "动漫脚本·待测"
-    },
-    {
-      "key": "manche",
-      "name": "动漫巴士",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/动漫巴士.py",
-      "group": "动漫脚本·待测"
-    },
-    {
-      "key": "xifan",
-      "name": "稀饭动漫",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/稀饭动漫.py",
-      "group": "动漫脚本·待测"
+      "group": "动漫脚本·已修复"
     }
   ],
   "parses": []
