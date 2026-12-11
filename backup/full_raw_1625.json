@@ -15929,16 +15929,6 @@
    "group": "其他"
   },
   {
-   "key": "Moovie 影牛.py",
-   "name": "💥Moovie 影牛💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/Moovie 影牛.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
    "key": "TOPTV.py",
    "name": "💥TOPTV💥",
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/TOPTV.py",
@@ -16283,37 +16273,6 @@
    "key": "truvaze_client.py",
    "name": "💥truvaze_client💥",
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/truvaze.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
-   "key": "tube8.py",
-   "name": "💥tube8💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/tube8.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
-   "key": "vf.py",
-   "name": "💥vf333💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/vf.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "changeable": 1,
-   "group": "其他"
-  },
-  {
-   "key": "vf四级老片.py",
-   "name": "💥vf四级老片💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/vf四级老片.py",
    "filterable": 1,
    "quickSearch": 1,
    "searchable": 1,
@@ -16685,16 +16644,6 @@
    "key": "多瑙影院.py",
    "name": "💥多瑙影院💥",
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/多瑙影院.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
-   "key": "夜色.py",
-   "name": "💥夜色💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/夜色.py",
    "filterable": 1,
    "quickSearch": 1,
    "searchable": 1,
@@ -18006,16 +17955,6 @@
    "key": "韩剧巴士.py",
    "name": "💥韩剧巴士💥",
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/韩剧巴士.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
-   "key": "韩国BJ.py",
-   "name": "💥韩国BJ💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/韩国BJ.py",
    "filterable": 1,
    "quickSearch": 1,
    "searchable": 1,
