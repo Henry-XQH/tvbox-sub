@@ -1609,19 +1609,6 @@
    "group": "其他"
   },
   {
-   "key": "91动漫.py",
-   "name": "💥91动漫💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/91动漫.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "91大赛 (1).py",
    "name": "💥91大赛💥",
    "type": 3,
