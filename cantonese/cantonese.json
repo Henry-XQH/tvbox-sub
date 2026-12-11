@@ -1,0 +1,166 @@
+{
+  "name": "粤语动漫·测试订阅",
+  "version": "2026-12-11-cantonese-test",
+  "desc": "仅点播；综合CMS含动漫/港剧分区，动漫脚本源主站在线待实测；粤漫未纳入。",
+  "spider": "",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "jianan",
+      "name": "建安·动漫",
+      "type": 1,
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "综艺",
+        "电影",
+        "剧集"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "taopian",
+      "name": "淘片·动漫港台",
+      "type": 1,
+      "api": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫/国产动漫",
+        "动漫/日本动漫",
+        "综艺/港台综艺",
+        "电视剧/台湾剧"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "xiaogu",
+      "name": "小咕·动漫少儿",
+      "type": 1,
+      "api": "https://xy.183933.xyz/php/咪咕.php",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "少儿",
+        "电视剧",
+        "电影"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "guangsu",
+      "name": "光速·含动漫",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "电影",
+        "电视剧",
+        "综艺"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "huya",
+      "name": "虎牙·动漫港剧",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "中国动漫",
+        "日本动漫",
+        "香港剧",
+        "电视剧"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "tianya",
+      "name": "天涯·综合",
+      "type": 1,
+      "api": "http://tyyszy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "电影",
+        "电视剧",
+        "综艺"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "hongniu",
+      "name": "红牛·含动漫",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "日本动漫",
+        "港澳剧",
+        "电影"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "haohua",
+      "name": "豪华·含动漫",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [
+        "动漫",
+        "中国动漫",
+        "日本动漫",
+        "香港剧"
+      ],
+      "group": "综合采集·含动漫港台"
+    },
+    {
+      "key": "yinghua",
+      "name": "樱花动漫",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/樱花动漫.py",
+      "group": "动漫脚本·待测"
+    },
+    {
+      "key": "xigua",
+      "name": "西瓜卡通",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/西瓜卡通.py",
+      "group": "动漫脚本·待测"
+    },
+    {
+      "key": "manche",
+      "name": "动漫巴士",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/动漫巴士.py",
+      "group": "动漫脚本·待测"
+    },
+    {
+      "key": "xifan",
+      "name": "稀饭动漫",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/稀饭动漫.py",
+      "group": "动漫脚本·待测"
+    }
+  ],
+  "parses": []
+}
