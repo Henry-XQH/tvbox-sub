@@ -54,16 +54,6 @@
       "group": "综合-采集站"
     },
     {
-      "searchable": 1,
-      "search": 1,
-      "quickSearch": 1,
-      "api": "https://www.heiliaozyapi.com/api.php/provide/vod/",
-      "key": "黑料-2",
-      "type": 1,
-      "name": "🍊黑料",
-      "group": "综合-采集站"
-    },
-    {
       "key": "U酷影视",
       "name": "U酷影视",
       "type": 0,
@@ -405,16 +395,6 @@
       "group": "综合-采集站"
     },
     {
-      "key": "155",
-      "name": "155",
-      "api": "https://155api.com/api.php/provide/vod",
-      "type": 1,
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站"
-    },
-    {
       "name": "ckzyCK资源",
       "key": "11CK2",
       "type": 1,
@@ -431,24 +411,6 @@
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/from/hnyun/at/xml/",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1,
-      "group": "综合-采集站"
-    },
-    {
-      "key": "jkunzy.com",
-      "name": "💕jkun(直连)",
-      "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1,
-      "group": "综合-采集站"
-    },
-    {
-      "key": "laosebizy.com",
-      "name": "💕老色逼(直连)",
-      "type": 1,
-      "api": "https://apilsbzy1.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
       "filterable": 1,
       "group": "综合-采集站"
     },
@@ -579,28 +541,10 @@
       "filterable": 0
     },
     {
-      "key": "didizy.com",
-      "name": "滴滴直连",
-      "type": "cms",
-      "api": "https://api.ddapi.cc/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "hongniu",
       "name": "红牛",
       "type": "cms",
       "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
-      "key": "聚合CMS",
-      "name": "聚合",
-      "type": "cms",
-      "api": "http://150.109.94.44:1112/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -9114,16 +9058,6 @@
       "group": "其他"
     },
     {
-      "key": "花都影院.py",
-      "name": "💞花都影院💞",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/花都影院.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "闪雷.py",
       "name": "💞闪雷雷💞",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py3/闪雷.py",
@@ -9155,29 +9089,9 @@
       "group": "其他"
     },
     {
-      "key": "2048基地.py",
-      "name": "💥2048基地💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/2048基地.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "30剧集网.py",
       "name": "💥30剧集网💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/30剧集网.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "3bmm_spider.py",
-      "name": "💥3bmm_spider💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/3bmm_spider.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -9253,16 +9167,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "changeable": 1,
-      "group": "其他"
-    },
-    {
-      "key": "51暗网.py",
-      "name": "💥51暗网💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/51暗网.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
       "group": "其他"
     },
     {
@@ -9358,29 +9262,9 @@
       "group": "其他"
     },
     {
-      "key": "91黑料网8.py",
-      "name": "💥91黑料网​5💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/91黑料网.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "92523影视.py",
       "name": "💥92523影视💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/92523影视.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "9g88x.py",
-      "name": "💥9g88x💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/9g88x.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -9421,16 +9305,6 @@
       "key": "FullHD.py",
       "name": "💥FullHD33💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/FullHD.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "GG51.py",
-      "name": "💥GG51💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/GG51.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -9819,16 +9693,6 @@
       "group": "其他"
     },
     {
-      "key": "tube8.py",
-      "name": "💥tube8💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/tube8.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "vf.py",
       "name": "💥vf333💥",
       "type": 3,
@@ -9880,16 +9744,6 @@
       "group": "其他"
     },
     {
-      "key": "一个区.py",
-      "name": "💥一个区💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/一个区.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "一抖阁.py",
       "name": "💥一抖阁💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/一抖阁.py",
@@ -9913,16 +9767,6 @@
       "key": "七区.py",
       "name": "💥七区💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/七区.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "三流视频.py",
-      "name": "💥三流视频💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/三流视频.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -10020,16 +9864,6 @@
       "changeable": 1,
       "filterable": 1,
       "timeout": 60,
-      "group": "其他"
-    },
-    {
-      "key": "优质粉嫩鲍.py",
-      "name": "💥优质粉嫩鲍💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/优质粉嫩鲍.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
       "group": "其他"
     },
     {
@@ -10343,16 +10177,6 @@
       "group": "其他"
     },
     {
-      "key": "妲己.py",
-      "name": "💥妲己💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/妲己.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "威视TV.py",
       "name": "💥威视TV💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/威视TV.py",
@@ -10463,16 +10287,6 @@
       "group": "其他"
     },
     {
-      "key": "怦然心动.py",
-      "name": "💥怦然心动💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/怦然心动.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "性运机场.py",
       "name": "💥性运机场💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/性运机场.py",
@@ -10506,16 +10320,6 @@
       "key": "房中密术.py",
       "name": "💥房中密术💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/房中密术.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "手鸡助手.py",
-      "name": "💥手鸡助手💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/手鸡助手.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -10616,16 +10420,6 @@
       "key": "权色视频.py",
       "name": "💥权色视频💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/权色视频.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "杏吧视频.py",
-      "name": "💥杏吧视频💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/杏吧视频.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -10775,39 +10569,9 @@
       "group": "其他"
     },
     {
-      "key": "溏心次元.py",
-      "name": "💥溏心次元💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/溏心次元.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "热播APP.py",
       "name": "💥热播影院22💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/热播APP.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "熊猫秒播.py",
-      "name": "💥熊猫秒播💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/熊猫秒播.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "爆款片库去广.py",
-      "name": "💥爆款片库💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/爆款片库去广.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -10848,16 +10612,6 @@
       "key": "猎手PY",
       "name": "💥猎手💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/T3猎手.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "猫咪AV.py",
-      "name": "💥猫咪AV💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/猫咪AV.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -10920,16 +10674,6 @@
       "key": "真它妈多分类.py",
       "name": "💥真它妈多分类💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/真它妈多分类.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "真实未流出.py",
-      "name": "💥真实未流出💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/真实未流出.py",
       "filterable": 1,
       "quickSearch": 1,
       "searchable": 1,
@@ -11017,16 +10761,6 @@
       "group": "其他"
     },
     {
-      "key": "精英突击.py",
-      "name": "💥精英突击💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/精英突击.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
-      "group": "其他"
-    },
-    {
       "key": "绝对影视.py",
       "name": "💥绝对影视💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/绝对影视.py",
@@ -11071,16 +10805,6 @@
       "quickSearch": 0,
       "filterable": 0,
       "changeable": 0,
-      "group": "其他"
-    },
-    {
-      "key": "肉视频.py",
-      "name": "💥肉视频💥",
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/肉视频.py",
-      "filterable": 1,
-      "quickSearch": 1,
-      "searchable": 1,
-      "type": 3,
       "group": "其他"
     },
     {
@@ -11143,17 +10867,6 @@
       "quickSearch": 1,
       "searchable": 1,
       "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "葡萄5区",
-      "name": "💥葡萄5区💥",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/葡萄5区.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
       "group": "其他"
     },
     {
@@ -11279,17 +10992,6 @@
       "group": "其他"
     },
     {
-      "key": "采集合集.py",
-      "name": "💥采集合集💥",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py3/采集合集1.py",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 0,
-      "changeable": 0,
-      "group": "其他"
-    },
-    {
       "key": "野马中文.py",
       "name": "💥野马中文💥",
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/野马中文.py",
@@ -11357,17 +11059,6 @@
       "quickSearch": 1,
       "searchable": 1,
       "type": 3,
-      "group": "其他"
-    },
-    {
-      "key": "香蕉.py",
-      "name": "💥香蕉💥",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py1/香蕉.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
       "group": "其他"
     },
     {
@@ -11690,13 +11381,6 @@
       "group": "其他"
     },
     {
-      "key": "xiang512.py",
-      "name": "👭xiang512👭",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py3/xiang512.py",
-      "group": "其他"
-    },
-    {
       "key": "ysxs.py",
       "name": "👭ysxs111👭",
       "type": 3,
@@ -11786,13 +11470,6 @@
       "name": "👭路漫漫👭",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/路漫漫.py",
-      "group": "其他"
-    },
-    {
-      "key": "高清仓库.py",
-      "name": "👭高清仓库👭",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py3/高清仓库.py",
       "group": "其他"
     },
     {
