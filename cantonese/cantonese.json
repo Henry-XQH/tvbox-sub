@@ -1,7 +1,7 @@
 {
   "name": "粤语动漫·手机TVBox版2.0",
   "version": "2026-12-11-cantonese-tvbox-v2",
-  "desc": "仅点播；CMS 已实测可播；西瓜卡通已按新pframe链路修复；其余第三方脚本源列表结构已变/未实测，暂未纳入。",
+  "desc": "仅点播；CMS 已实测可播；西瓜卡通、樱花动漫已按站点新链路修复；稀饭动漫脚本已留底待限流解除复测，暂未纳入。",
   "spider": "",
   "wallpaper": "",
   "sites": [
@@ -106,6 +106,13 @@
       "name": "西瓜卡通(已修复)",
       "type": 3,
       "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
+      "group": "动漫脚本·已修复"
+    },
+    {
+      "key": "yinghua",
+      "name": "樱花动漫(已修复)",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
       "group": "动漫脚本·已修复"
     }
   ],
