@@ -1,7 +1,7 @@
 {
  "name": "快速源1",
  "version": "2026-12-11-fast1-v4",
- "updated_at": "2026-12-11T15:33:25+08:00",
+ "updated_at": "2026-12-11T15:36:57+08:00",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
@@ -5967,6 +5967,19 @@
    "filterable": 1,
    "categories": [],
    "group": "其他"
+  },
+  {
+   "key": "drpy_js_ddys-2",
+   "name": "低端影视(DRPY)",
+   "type": 3,
+   "api": "http://home.jundie.top:666/JS/dr_py/libs/drpy.min.js",
+   "ext": "http://home.jundie.top:666/JS/dr_py/js/ddys.js",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "新增-采集"
   }
  ],
  "lives": [],
