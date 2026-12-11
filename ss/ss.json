@@ -448,6 +448,45 @@
    "filterable": 0,
    "categories": [],
    "group": "SS"
+  },
+  {
+   "key": "色逼",
+   "name": "[137ms|zy] 🍊色逼",
+   "type": 1,
+   "api": "https://apilsbzy1.com/api.php/provide/vod/at/json",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "SS"
+  },
+  {
+   "key": "猫咪TV.py",
+   "name": "💥猫咪TV💥",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/猫咪TV.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "SS"
+  },
+  {
+   "key": "善良的小姨子.py",
+   "name": "💥善良的小姨子💥",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/善良的小姨子.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "SS"
   }
  ],
  "lives": [],
