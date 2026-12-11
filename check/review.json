@@ -1571,39 +1571,6 @@
    "falsePositive": false
   },
   {
-   "key": "tube8.py",
-   "name": "💥tube8💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/tube8.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "检查-FULL成人",
-   "reasons": [
-    "成人名称",
-    "成人域名"
-   ],
-   "falsePositive": false
-  },
-  {
-   "key": "vf四级老片.py",
-   "name": "💥vf四级老片💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/vf四级老片.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "检查-FULL成人",
-   "reasons": [
-    "成人名称"
-   ],
-   "falsePositive": false
-  },
-  {
    "key": "youav.py",
    "name": "💥youav💥",
    "type": 3,
@@ -1736,22 +1703,6 @@
    "name": "💥四色💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/四色.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "检查-FULL成人",
-   "reasons": [
-    "成人名称"
-   ],
-   "falsePositive": false
-  },
-  {
-   "key": "夜色.py",
-   "name": "💥夜色💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/夜色.py",
    "ext": "",
    "searchable": 1,
    "quickSearch": 1,
