@@ -1,0 +1,43 @@
+{
+  "name": "粤语动漫·LibreTV版2.0",
+  "version": "2026-12-11-cantonese-libretv-v2",
+  "sources": [
+    {
+      "name": "淘片·动漫港台",
+      "url": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "detail": "https://taopianapi.com/cjapi/mc/vod/json.html",
+      "isAdult": false
+    },
+    {
+      "name": "光速·含动漫",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "detail": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "isAdult": false
+    },
+    {
+      "name": "虎牙·动漫港剧",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "detail": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "isAdult": false
+    },
+    {
+      "name": "天涯·综合",
+      "url": "http://tyyszy.com/api.php/provide/vod",
+      "detail": "http://tyyszy.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "红牛·含动漫",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "detail": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "isAdult": false
+    },
+    {
+      "name": "豪华·含动漫",
+      "url": "https://hhzyapi.com/api.php/provide/vod/",
+      "detail": "https://hhzyapi.com/api.php/provide/vod/",
+      "isAdult": false
+    }
+  ],
+  "liveSources": []
+}
