@@ -804,19 +804,6 @@
    "group": "其他"
   },
   {
-   "key": "樱花动漫1",
-   "name": "🎼樱花动漫🎼",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/樱花动漫.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "美剧天堂.py",
    "name": "💥美剧天堂💥",
    "type": 3,
