@@ -1,7 +1,7 @@
 {
  "name": "干净源 V9",
  "version": "2026-12-11-v9",
- "updated_at": "2026-12-11T18:01:11+08:00",
+ "updated_at": "2026-12-13",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
@@ -4711,6 +4711,12 @@
    "group": "动漫脚本·已修复"
   }
  ],
- "lives": [],
+ "lives": [
+  {
+   "name": "直播合集（港台·央视·卫视·其他）",
+   "type": 0,
+   "url": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/live/all_channels.m3u"
+  }
+ ],
  "parses": []
 }
