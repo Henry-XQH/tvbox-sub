@@ -16160,16 +16160,6 @@
    "group": "其他"
   },
   {
-   "key": "hubff.py",
-   "name": "💥hubff💥",
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/hubff.py",
-   "filterable": 1,
-   "quickSearch": 1,
-   "searchable": 1,
-   "type": 3,
-   "group": "其他"
-  },
-  {
    "key": "juzi.py",
    "name": "💥juzi💥",
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/juzi.py",
