@@ -1503,23 +1503,6 @@
    "falsePositive": false
   },
   {
-   "key": "fulao2.py",
-   "name": "💥fulao2💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/fulao2.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "检查-FULL成人",
-   "reasons": [
-    "成人名称",
-    "成人域名"
-   ],
-   "falsePositive": false
-  },
-  {
    "key": "fulleroticmovies怀旧经典.py",
    "name": "💥fulleroticmovies怀旧经典💥",
    "type": 3,
