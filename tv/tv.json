@@ -1183,32 +1183,6 @@
    "group": "其他"
   },
   {
-   "key": "4k日本动漫1.py",
-   "name": "💥4k日本动漫💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/4k日本动漫.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
-   "key": "4k日本动漫.py",
-   "name": "💥4k日本动漫💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/4k日本动漫.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "51大赛.py",
    "name": "💥51大赛💥",
    "type": 3,
@@ -7258,8 +7232,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-10-tv2",
- "updated_at": "2026-12-11T10:49:10.326Z",
+ "version": "2026-12-13-tv3",
+ "updated_at": "2026-12-13 19:53:13",
  "recommended_meta": {
   "generated_at": "2026-12-09T04:49:39",
   "base": "tvbox.json",
