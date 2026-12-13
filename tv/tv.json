@@ -348,19 +348,6 @@
    "group": "综合-采集站"
   },
   {
-   "key": "11CK2",
-   "name": "ckzyCK资源",
-   "type": 1,
-   "api": "https://ckzy.me/api.php/provide/vod/",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "综合-采集站"
-  },
-  {
    "key": "ikun-3",
    "name": "iKun资源",
    "type": 1,
