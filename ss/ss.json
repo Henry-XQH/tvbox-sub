@@ -1,6 +1,6 @@
 {
  "name": "SS V2",
- "version": "2026-12-13-ssv4",
+ "version": "2026-12-13-ssv5",
  "updated_at": "2026-12-13",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
@@ -506,6 +506,19 @@
    "name": "💥魔色365💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/魔色365.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "SS"
+  },
+  {
+   "key": "撸壮元.py",
+   "name": "💥撸壮元💥",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/撸壮元.py",
    "ext": "",
    "jar": "",
    "searchable": 1,
