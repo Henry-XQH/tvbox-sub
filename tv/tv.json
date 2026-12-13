@@ -1677,19 +1677,6 @@
    "group": "其他"
   },
   {
-   "key": "一抖阁.py",
-   "name": "💥一抖阁💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/一抖阁.py",
-   "ext": "",
-   "jar": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "其他"
-  },
-  {
    "key": "一起草.py",
    "name": "💥一起草💥",
    "type": 3,
