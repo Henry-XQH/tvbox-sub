@@ -1923,22 +1923,6 @@
    "falsePositive": false
   },
   {
-   "key": "禁片天堂.py",
-   "name": "💥禁片天堂💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py2/禁片天堂.py",
-   "ext": "",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "检查-FULL成人",
-   "reasons": [
-    "成人名称"
-   ],
-   "falsePositive": false
-  },
-  {
    "key": "肉视频.py",
    "name": "💥肉视频💥",
    "type": 3,
