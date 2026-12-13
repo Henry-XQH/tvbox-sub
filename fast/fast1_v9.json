@@ -1,7 +1,7 @@
 {
  "name": "干净源 V9",
- "version": "2026-12-13-v9c",
- "updated_at": "2026-12-13 19:46:18",
+ "version": "2026-12-13-v9d",
+ "updated_at": "2026-12-13 19:50:44",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
@@ -583,6 +583,32 @@
    "name": "💥808影视💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/808影视.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "其他"
+  },
+  {
+   "key": "4k日本动漫.py",
+   "name": "4K日本动漫",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/4k日本动漫.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "其他"
+  },
+  {
+   "key": "4k日本动漫1.py",
+   "name": "测试4K日本动漫",
+   "type": 3,
+   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/4k日本动漫.py",
    "ext": "",
    "jar": "",
    "searchable": 1,
