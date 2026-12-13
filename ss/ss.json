@@ -1,7 +1,7 @@
 {
  "name": "SS V2",
- "version": "2026-12-13-ssv6",
- "updated_at": "2026-12-13",
+ "version": "2026-12-13-ssv7",
+ "updated_at": "2026-12-13 10:44:18",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
@@ -532,6 +532,19 @@
    "name": "💥一抖阁💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/一抖阁.py",
+   "ext": "",
+   "jar": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "SS"
+  },
+  {
+   "key": "11CK2",
+   "name": "ckzyCK资源",
+   "type": 1,
+   "api": "https://ckzy.me/api.php/provide/vod/",
    "ext": "",
    "jar": "",
    "searchable": 1,
