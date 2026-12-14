@@ -1,7 +1,7 @@
 {
  "name": "干净源 V9",
- "version": "2026-12-13-v9f",
- "updated_at": "2026-12-13 20:08:04",
+ "version": "2026-12-14-v9g",
+ "updated_at": "2026-12-14 10:10:24",
  "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
@@ -1510,6 +1510,20 @@
    "filterable": 1,
    "categories": [],
    "group": "动漫脚本·已修复"
+  },
+  {
+   "key": "粤迷",
+   "name": "🦊粤迷┃港剧",
+   "type": 3,
+   "api": "csp_MaiDuiDuiGuard",
+   "jar": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/jar/fan.txt;md5;260ed9feb9da3e76147be7ee9e017005",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "timeout": 10,
+   "group": "测试-饭太硬"
   }
  ],
  "lives": [
