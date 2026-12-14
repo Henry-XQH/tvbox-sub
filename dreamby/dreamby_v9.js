@@ -69,13 +69,67 @@ function apiUrl(site, params) {
 async function httpText(url) {
   var headers = { 'User-Agent': UA, 'Accept': 'application/json, text/plain, */*' };
   if (typeof Widget !== 'undefined' && Widget.http && typeof Widget.http.get === 'function') {
-    var r = await Widget.http.get(url, { headers: headers, timeout: 15 });
+    var r = await Widget.http.get(url, { headers: headers, timeout: 8 });
     var d = r && r.data !== undefined ? r.data : r;
     if (d && typeof d === 'object') return JSON.stringify(d);
     return str(d);
   }
   var resp = await fetch(url, { headers: headers });
   return await resp.text();
+}
+
+/* ---- 缓存：优先用宿主 $cache / Widget.cache，其次进程内 ---- */
+
+var MEM = {};
+
+function cacheApi() {
+  if (typeof $cache !== 'undefined' && $cache) return $cache;
+  if (typeof Widget !== 'undefined' && Widget.cache) return Widget.cache;
+  return null;
+}
+
+function cacheGet(key) {
+  var api = cacheApi();
+  var hit = MEM[key];
+  if (!hit && api && api.get) {
+    try { var got = api.get(key); if (got) hit = typeof got === 'string' ? JSON.parse(got) : got; } catch (e) {}
+  }
+  if (!hit || !(hit.expires > Date.now())) return null;
+  return hit.value;
+}
+
+function cacheSet(key, value, seconds) {
+  var entry = { expires: Date.now() + seconds * 1000, value: value };
+  MEM[key] = entry;
+  var api = cacheApi();
+  try { if (api && api.set) api.set(key, entry); } catch (e) {}
+}
+
+async function cached(key, seconds, loader) {
+  var hit = cacheGet(key);
+  if (hit) return hit;
+  var value = await loader();
+  cacheSet(key, value, seconds);
+  return value;
+}
+
+/* 到点就放弃，避免某个慢站拖住整屏 */
+function deadline(promise, ms) {
+  return new Promise(function (resolve) {
+    var done = false;
+    var timer = setTimeout(function () { if (!done) { done = true; resolve(null); } }, ms);
+    Promise.resolve(promise).then(function (v) {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      resolve(v);
+    }).catch(function () {
+      if (done) return;
+      done = true;
+      clearTimeout(timer);
+      resolve(null);
+    });
+  });
 }
 
 async function apiGet(site, params) {
@@ -160,20 +214,24 @@ function getManifest() {
 /* ---------------- 首页 ---------------- */
 
 async function getHome() {
+  return cached('v9:home', 300, loadHome);
+}
+
+async function loadHome() {
   var sites = pickSites(HOME_KEYS);
   var sections = [];
   var hero = [];
   var jobs = sites.map(function (site) {
-    return apiGet(site, 'ac=detail&pg=1').then(function (j) {
+    return deadline(apiGet(site, 'ac=detail&pg=1').then(function (j) {
       if (!j || !j.list || !j.list.length) return null;
       var items = [];
-      for (var i = 0; i < j.list.length && i < 18; i++) {
+      for (var i = 0; i < j.list.length && i < 12; i++) {
         var it = toItem(site, j.list[i]);
         if (it.title) items.push(it);
       }
       if (!items.length) return null;
       return { site: site, items: items };
-    }).catch(function () { return null; });
+    }).catch(function () { return null; }), 7000);
   });
   var done = await Promise.all(jobs);
   for (var i2 = 0; i2 < done.length; i2++) {
@@ -253,6 +311,10 @@ async function getCategory(ctx) {
   var args = obj(ctx);
   var page = Number(args.page) > 0 ? Number(args.page) : 1;
   var pageId = str(args.pageId || args.id || 'cat:dzzy');
+  return cached('v9:c:' + pageId + ':' + page, 180, function () { return loadCategory(pageId, page); });
+}
+
+async function loadCategory(pageId, page) {
   var bare = pageId.indexOf('cat:') === 0 ? pageId.slice(4) : pageId;
 
   var parts = bare.split(':');
@@ -293,6 +355,10 @@ async function search(ctx) {
   var args = obj(ctx);
   var page = Number(args.page) > 0 ? Number(args.page) : 1;
   var query = str(args.query || args.keyword || args.wd || args.text).trim();
+  return cached('v9:s:' + query + ':' + page, 300, function () { return doSearch(query, page); });
+}
+
+async function doSearch(query, page) {
   var pid = 'search:' + encodeURIComponent(query);
   if (!query) {
     var empty = listPage(pid, '搜索', [], page, false);
@@ -356,6 +422,10 @@ function splitPlayUrl(vodPlayUrl, vodPlayFrom) {
 }
 
 async function loadDetail(id) {
+  return cached('v9:d:' + id, 600, function () { return fetchDetail(id); });
+}
+
+async function fetchDetail(id) {
   var parsed = parseItemId(id);
   var site = siteByKey(parsed.site) || SITES[0];
   var j = await apiGet(site, 'ac=detail&ids=' + encodeURIComponent(parsed.vodId));
