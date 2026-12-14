@@ -1507,6 +1507,20 @@
    "filterable": 1,
    "categories": [],
    "group": "动漫脚本·已修复"
+  },
+  {
+   "key": "粤迷",
+   "name": "🦊粤迷┃港剧",
+   "type": 3,
+   "api": "csp_MaiDuiDuiGuard",
+   "jar": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/jar/fan.txt;md5;260ed9feb9da3e76147be7ee9e017005",
+   "ext": "",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "changeable": 1,
+   "timeout": 10,
+   "group": "测试-饭太硬"
   }
  ],
  "lives": [
@@ -4215,8 +4229,8 @@
  "tihuan": [
   "cnzz.com"
  ],
- "version": "2026-12-13-tv5",
- "updated_at": "2026-12-13 20:08:10",
+ "version": "2026-12-14-tv6",
+ "updated_at": "2026-12-14 10:15:30",
  "recommended_meta": {
   "generated_at": "2026-12-09T04:49:39",
   "base": "tvbox.json",
