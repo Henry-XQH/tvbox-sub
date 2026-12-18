@@ -1,8 +1,8 @@
 {
  "name": "干净源 V9",
- "version": "2026-12-14-v9g",
- "updated_at": "2026-12-14 10:10:24",
- "spider": "./deps/feishu-sync/%E4%B8%80%E6%9C%A8%E6%BA%90/JAR/XB%E5%8C%85jar/LIBVIO.jar;md5;da018b4f9e93e66d29be9ff5013a2059",
+ "version": "2026-12-18-v9h",
+ "updated_at": "2026-12-18 19:34:51",
+ "spider": "",
  "wallpaper": "https://t.alcy.cc/ys",
  "sites": [
   {
@@ -697,7 +697,7 @@
   },
   {
    "key": "奈非工厂(需自备梯子).py",
-   "name": "💥奈非工厂💥",
+   "name": "💥奈非工厂(备用)💥",
    "type": 3,
    "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/奈非工厂(需自备梯子).py",
    "ext": "",
