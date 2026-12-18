@@ -1,7 +1,7 @@
 {
  "name": "动漫专区·1080P",
- "version": "2026-12-18-anime-v4",
- "updated_at": "2026-12-18 19:48:40 (UTC+8)",
+ "version": "2026-12-18-anime-v5",
+ "updated_at": "2026-12-18 20:02:55 (UTC+8)",
  "wallpaper": "",
  "spider": "",
  "sites": [
@@ -193,7 +193,7 @@
    "key": "xigua_fix",
    "name": "西瓜卡通(已修复)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
+   "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -203,7 +203,7 @@
    "key": "yinghua_fix",
    "name": "樱花动漫(已修复)",
    "type": 3,
-   "api": "https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
+   "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
