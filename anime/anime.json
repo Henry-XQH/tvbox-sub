@@ -1,7 +1,7 @@
 {
  "name": "动漫专区·1080P",
- "version": "2026-12-18-anime-v1",
- "updated_at": "2026-12-18 19:13:58 (UTC+8)",
+ "version": "2026-12-18-anime-v2",
+ "updated_at": "2026-12-18 19:16:29 (UTC+8)",
  "wallpaper": "",
  "spider": "",
  "sites": [
@@ -17,21 +17,10 @@
    "group": "1080P·采集"
   },
   {
-   "key": "modou1080",
-   "name": "墨斗·1080P",
+   "key": "guangsu_gs1080",
+   "name": "光速·动漫gsm3u8",
    "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "modu1080",
-   "name": "魔都·1080P",
-   "type": 1,
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -50,10 +39,43 @@
    "group": "1080P·采集"
   },
   {
+   "key": "haohua1080",
+   "name": "豪华·含动漫",
+   "type": 1,
+   "api": "https://hhzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
    "key": "hongniu1080",
    "name": "红牛·1080P",
    "type": 1,
    "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
+   "key": "hongniu2_1080",
+   "name": "红牛·含动漫",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
+   "key": "huya_gj1080",
+   "name": "虎牙·动漫港剧",
+   "type": 1,
+   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -98,6 +120,28 @@
    "name": "TV金鹰资源·1080P",
    "type": 1,
    "api": "https://jyzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
+   "key": "modou1080",
+   "name": "墨斗·1080P",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
+   "key": "modu1080",
+   "name": "魔都·1080P",
+   "type": 1,
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
