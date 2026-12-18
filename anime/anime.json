@@ -1,7 +1,7 @@
 {
  "name": "动漫专区·1080P",
- "version": "2026-12-18-anime-v2",
- "updated_at": "2026-12-18 19:16:29 (UTC+8)",
+ "version": "2026-12-18-anime-v3",
+ "updated_at": "2026-12-18 19:24:08 (UTC+8)",
  "wallpaper": "",
  "spider": "",
  "sites": [
@@ -142,6 +142,17 @@
    "name": "魔都·1080P",
    "type": 1,
    "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "categories": [],
+   "group": "1080P·采集"
+  },
+  {
+   "key": "sl360_1080",
+   "name": "360·秒播",
+   "type": 1,
+   "api": "https://360zy.com/api.php/provide/vod/",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
