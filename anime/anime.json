@@ -1,255 +1,255 @@
 {
- "name": "动漫专区·1080P",
- "version": "2026-12-18-anime-v5",
- "updated_at": "2026-12-18 20:02:55 (UTC+8)",
- "wallpaper": "",
- "spider": "",
- "sites": [
-  {
-   "key": "huya1080",
-   "name": "虎牙·1080P",
-   "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "guangsu_gs1080",
-   "name": "光速·动漫gsm3u8",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "guangsu1080",
-   "name": "光速·1080P",
-   "type": 1,
-   "api": "http://api.guangsuapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "haohua1080",
-   "name": "豪华·含动漫",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "hongniu1080",
-   "name": "红牛·1080P",
-   "type": 1,
-   "api": "https://www.hongniuzy3.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "hongniu2_1080",
-   "name": "红牛·含动漫",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "huya_gj1080",
-   "name": "虎牙·动漫港剧",
-   "type": 1,
-   "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "huohu1080",
-   "name": "火狐·1080P",
-   "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod/at/json",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "jinying1080",
-   "name": "金鹰点播·1080P",
-   "type": 1,
-   "api": "https://jinyingzy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "jinyingys1080",
-   "name": "金鹰影视·1080P",
-   "type": 1,
-   "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "jinyingzy1080",
-   "name": "TV金鹰资源·1080P",
-   "type": 1,
-   "api": "https://jyzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "modou1080",
-   "name": "墨斗·1080P",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "modu1080",
-   "name": "魔都·1080P",
-   "type": 1,
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "sl360_1080",
-   "name": "360·秒播",
-   "type": 1,
-   "api": "https://360zy.com/api.php/provide/vod/",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "categories": [],
-   "group": "1080P·采集"
-  },
-  {
-   "key": "yueman",
-   "name": "💥粤漫💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/粤漫.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "xigua_up",
-   "name": "💥西瓜卡通💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/西瓜卡通.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "dongmanbus",
-   "name": "💥动漫巴士💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/动漫巴士.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "xigua_fix",
-   "name": "西瓜卡通(已修复)",
-   "type": 3,
-   "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "yinghua_fix",
-   "name": "樱花动漫(已修复)",
-   "type": 3,
-   "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "douhua",
-   "name": "💥豆花影视2💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/豆花影视.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "bajie",
-   "name": "💥八戒影视💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/八戒影视.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "bajie8j",
-   "name": "👭八戒影视👭",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py5/8j.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  },
-  {
-   "key": "ysdq",
-   "name": "💥影视大全💥",
-   "type": 3,
-   "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/影视大全.py",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "group": "动漫脚本"
-  }
- ],
- "lives": [],
- "parses": []
+  "name": "动漫专区·1080P",
+  "version": "2026-12-18-anime-v6",
+  "updated_at": "2026-12-18 20:02:55 (UTC+8)",
+  "wallpaper": "",
+  "spider": "",
+  "sites": [
+    {
+      "key": "guangsu1080",
+      "name": "光速·1080P",
+      "type": 1,
+      "api": "http://api.guangsuapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "hongniu1080",
+      "name": "红牛·1080P",
+      "type": 1,
+      "api": "https://www.hongniuzy3.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "huohu1080",
+      "name": "火狐·1080P",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "jinying1080",
+      "name": "金鹰点播·1080P",
+      "type": 1,
+      "api": "https://jinyingzy.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "jinyingys1080",
+      "name": "金鹰影视·1080P",
+      "type": 1,
+      "api": "https://jinyingzy.com/provide/vod/from/jinyingm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "jinyingzy1080",
+      "name": "TV金鹰资源·1080P",
+      "type": 1,
+      "api": "https://jyzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "huya1080",
+      "name": "虎牙·1080P",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8/at/json",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "guangsu_gs1080",
+      "name": "光速·动漫gsm3u8",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "hongniu2_1080",
+      "name": "红牛·含动漫",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "huya_gj1080",
+      "name": "虎牙·动漫港剧",
+      "type": 1,
+      "api": "https://www.huyaapi.com/api.php/provide/vod/from/hym3u8",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "modou1080",
+      "name": "墨斗·1080P",
+      "type": 1,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "modu1080",
+      "name": "魔都·1080P",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "haohua1080",
+      "name": "豪华·含动漫",
+      "type": 1,
+      "api": "https://hhzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "sl360_1080",
+      "name": "360·秒播",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "categories": [],
+      "group": "1080P·采集"
+    },
+    {
+      "key": "yueman",
+      "name": "💥粤漫💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/粤漫.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "xigua_up",
+      "name": "💥西瓜卡通💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py8/西瓜卡通.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "dongmanbus",
+      "name": "💥动漫巴士💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/动漫巴士.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "xigua_fix",
+      "name": "西瓜卡通(已修复)",
+      "type": 3,
+      "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/xigua.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "yinghua_fix",
+      "name": "樱花动漫(已修复)",
+      "type": 3,
+      "api": "https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/cantonese/script/yinghua.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "douhua",
+      "name": "💥豆花影视2💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/豆花影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "bajie",
+      "name": "💥八戒影视💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py/八戒影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "bajie8j",
+      "name": "👭八戒影视👭",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py5/8j.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    },
+    {
+      "key": "ysdq",
+      "name": "💥影视大全💥",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/py9/影视大全.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "group": "动漫脚本"
+    }
+  ],
+  "lives": [],
+  "parses": []
 }
