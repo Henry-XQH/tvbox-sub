@@ -2,6 +2,23 @@
 
 本目录用于**单独存放动漫订阅**，与主订阅（V9 / 电视端 / LibreTV / SS）解耦，方便独立维护和测试。
 
+## 订阅地址
+
+**国内加速（推荐，实时生效）**
+```
+https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/anime/anime.json
+```
+
+**jsDelivr（最快约 60ms，但缓存 12 小时才更新）**
+```
+https://fastly.jsdelivr.net/gh/Henry-XQH/tvbox-sub@main/anime/anime.json
+```
+
+**GitHub 原生**
+```
+https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/anime/anime.json
+```
+
 ## 目录结构
 
 ```
@@ -11,17 +28,10 @@ anime/
 └── 1080p_sources.md   # 1080P 高画质源记录与实测
 ```
 
-## 订阅地址
-
-```
-https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/anime/anime.json
-```
-
-## 内容构成（v4，2026-12-18）
+## 内容构成（v5，2026-12-18）
 
 **1080P·采集（14 条）**
 虎牙 / 光速·动漫gsm3u8 / 光速 / 豪华·含动漫 / 红牛 / 红牛·含动漫 / 虎牙·动漫港剧 / 火狐 / 金鹰点播 / 金鹰影视 / TV金鹰资源 / 墨斗 / 魔都 / 360·秒播
-—— 经「马修第二季 / 哆啦A梦第5季 / 火影忍者 / 师兄啊师兄 / 进击的巨人 / 葬送的芙莉莲」等多个样本实测，详见 `1080p_sources.md`
 
 **动漫脚本（9 条）**
 粤漫 / 西瓜卡通 / 动漫巴士 / 西瓜卡通(已修复) / 樱花动漫(已修复) / 豆花影视2 / 八戒影视 / 八戒影视(8j) / 影视大全
@@ -32,13 +42,9 @@ https://raw.githubusercontent.com/Henry-XQH/tvbox-sub/main/anime/anime.json
 - 采集源判定：**只要在任一部片里标注 1080P 即收录**
 - 同站多显示名（后端接口一致）只收 1 条
 - 不含直播源
-- 脚本源优先自托管修复版，上游失效时切到本地副本
+- 脚本源优先自托管修复版；自托管脚本一律走 edgeone 镜像，避免国内直连 raw 失败
 - 与 `cantonese/`（粤语动漫 2.0）同级，是两个独立订阅
 
 ## 版本
 
-- 目录建立：2026-12-18
-- v1（14 条：9 采集 + 5 脚本）
-- v2（18 条：13 采集 + 5 脚本，加火影那批 4 个 1080P）
-- v3（19 条：14 采集 + 5 脚本，加 360·秒播）
-- v4（23 条：14 采集 + 9 脚本，从 V9 补入豆花影视2 / 八戒影视×2 / 影视大全）
+- v1（14 条）→ v2（18 条）→ v3（19 条）→ v4（23 条，补 4 个 V9 脚本）→ v5（自托管脚本改走 edgeone）
